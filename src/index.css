@@ -1,0 +1,21 @@
+:root {
+  --near-black: #0a0204;
+  --deep-wine: #3a0610;
+  --dark-maroon: #12030a;
+  --wine-red: #8b1426;
+  --cream-pink: #f6dcdc;
+  --dark-wine: #14040a;
+  --white: #ffffff;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  overflow: hidden;
+  background: var(--near-black);
+}

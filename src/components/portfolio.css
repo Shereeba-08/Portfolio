@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap');
+
+.portfolio {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: #260007;
+  isolation: isolate;
+}
+
+.portfolio-art {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(100%, 1500px);
+  height: auto;
+  overflow: visible;
+}
+
+.portfolio-labels {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  fill: #fff0e8;
+}
+
+.portfolio-date {
+  font-size: 12.5px;
+}
+
+.portfolio-arrow {
+  cursor: pointer;
+}
+
+.arrow-line {
+  fill: none;
+  stroke: #fff0e8;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.big-word {
+  font-family: 'Poppins', sans-serif;
+  fill: #fff4ed;
+  letter-spacing: -12px;
+}
+
+.portfolio-signature {
+  font-family: 'Great Vibes', cursive;
+  fill: #f3b9a9;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.4));
+}
+
+.portfolio-contact {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  fill: #fff0e8;
+}
+
+.contact-circle {
+  fill: #760d21;
+  stroke: rgba(255, 230, 220, 0.5);
+  stroke-width: 1;
+}
+
+.linkedin-icon,
+.gmail-icon {
+  fill: white;
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.sparkle {
+  opacity: 0.9;
+  filter: drop-shadow(0 0 5px #ffb3b3);
+}
+
+@media (max-width: 768px) {
+  .portfolio {
+    min-height: 100svh;
+  }
+
+  .portfolio-art {
+    width: 100%;
+  }
+
+  .big-word {
+    letter-spacing: -5px;
+  }
+}

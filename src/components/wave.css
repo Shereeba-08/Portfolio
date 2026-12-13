@@ -1,0 +1,170 @@
+
+.wave-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  background: #180006;
+}
+
+/* Moving satin layers */
+.silk-layer {
+  position: absolute;
+  inset: -50%;
+  width: 200%;
+  height: 200%;
+  background:
+    repeating-linear-gradient(
+      125deg,
+      transparent 0%,
+      rgba(100, 0, 20, 0.2) 8%,
+      rgba(190, 15, 40, 0.3) 10%,
+      rgba(55, 0, 12, 0.6) 14%,
+      transparent 20%
+    );
+
+  filter: blur(20px);
+  transform-origin: center;
+}
+
+/* First flowing wave */
+.silk-one {
+  animation: silkFlowOne 12s ease-in-out infinite alternate;
+}
+
+/* Second flowing wave */
+.silk-two {
+  opacity: 0.7;
+  background:
+    repeating-linear-gradient(
+      145deg,
+      transparent 0%,
+      rgba(120, 0, 25, 0.3) 10%,
+      rgba(220, 30, 55, 0.25) 12%,
+      rgba(35, 0, 10, 0.6) 17%,
+      transparent 23%
+    );
+
+  animation: silkFlowTwo 16s ease-in-out infinite alternate;
+}
+
+/* Third flowing wave */
+.silk-three {
+  opacity: 0.5;
+  background:
+    repeating-linear-gradient(
+      110deg,
+      transparent 0%,
+      rgba(150, 0, 35, 0.35) 9%,
+      rgba(255, 55, 75, 0.2) 11%,
+      transparent 18%
+    );
+
+  animation: silkFlowThree 10s ease-in-out infinite alternate;
+}
+
+/* Moving light */
+.red-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: rgba(180, 0, 35, 0.17);
+  filter: blur(100px);
+
+  animation: glowMove 9s ease-in-out infinite alternate;
+}
+
+@keyframes silkFlowOne {
+  0% {
+    transform: rotate(-8deg) translate(-3%, -2%) scale(1);
+  }
+  100% {
+    transform: rotate(8deg) translate(3%, 4%) scale(1.1);
+  }
+}
+
+@keyframes silkFlowTwo {
+  0% {
+    transform: rotate(10deg) translate(3%, 2%);
+  }
+  100% {
+    transform: rotate(-10deg) translate(-4%, -3%);
+  }
+}
+
+@keyframes silkFlowThree {
+  0% {
+    transform: rotate(-5deg) translate(2%, 4%);
+  }
+  100% {
+    transform: rotate(7deg) translate(-3%, -2%);
+  }
+}
+
+@keyframes glowMove {
+  0% {
+    left: -150px;
+    top: 0;
+  }
+  100% {
+    left: 65%;
+    top: 55%;
+  }
+}
+
+/* Decorative crystals */
+.crystal {
+  position: absolute;
+  color: #ffb5bc;
+  font-size: 85px;
+  text-shadow:
+    0 0 10px #ff334f,
+    0 0 25px #ff173e,
+    0 0 45px #c90035;
+
+  animation: crystalGlow 3s ease-in-out infinite alternate;
+}
+
+.crystal-top {
+  top: 10px;
+  left: 35px;
+}
+
+.crystal-bottom {
+  bottom: 10px;
+  right: 35px;
+}
+
+@keyframes crystalGlow {
+  from {
+    opacity: 0.5;
+    transform: scale(0.9) rotate(-8deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.1) rotate(8deg);
+  }
+}
+
+.contact-symbol {
+  position: absolute;
+  top: 35%;
+  left: 8%;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffd6d6;
+  background: rgba(255, 220, 220, 0.08);
+  border: 1px solid rgba(255, 220, 220, 0.4);
+
+  box-shadow: 0 0 20px rgba(255, 150, 160, 0.2);
+  z-index: 2;
+}

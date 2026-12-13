@@ -1,0 +1,128 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap');
+
+.about-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background: #260007;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  padding: 60px 30px;
+  box-sizing: border-box;
+}
+
+.about-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1050px;
+  color: #fff1eb;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-back {
+  background: transparent;
+  border: 1px solid rgba(255, 225, 220, 0.6);
+  color: #fff1eb;
+  padding: 11px 25px;
+  border-radius: 30px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.about-back:hover {
+  background: #fff1eb;
+  color: #500015;
+}
+
+.about-small-title {
+  margin-top: 65px;
+  font-size: 13px;
+  letter-spacing: 5px;
+  color: #f3b2aa;
+}
+
+.about-heading {
+  font-size: clamp(55px, 9vw, 105px);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 10px 0;
+  color: #fff2ec;
+}
+
+.about-heading span {
+  color: #e69a91;
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+}
+
+.about-name {
+  font-size: clamp(24px, 4vw, 42px);
+  font-family: 'Great Vibes', cursive;
+  color: #f3b9a9;
+  font-weight: 400;
+  margin: 25px 0;
+}
+
+.about-line {
+  width: 90px;
+  height: 3px;
+  background: #d98982;
+  margin: 25px 0;
+}
+
+.about-description {
+  max-width: 750px;
+  font-size: 15px;
+  line-height: 2;
+  font-weight: 300;
+  color: #f6ded9;
+}
+
+.about-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 55px;
+}
+
+.about-details div {
+  padding: 25px;
+  background: rgba(80, 0, 18, 0.35);
+  border: 1px solid rgba(255, 220, 210, 0.22);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.about-details span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #e7a49c;
+}
+
+.about-details h3 {
+  font-size: 15px;
+  font-weight: 400;
+  color: #fff1eb;
+  margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+  .about-details {
+    grid-template-columns: 1fr;
+  }
+
+  .about-small-title {
+    margin-top: 45px;
+  }
+
+  .about-page {
+    padding: 35px 20px;
+  }
+}
