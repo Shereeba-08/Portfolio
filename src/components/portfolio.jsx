@@ -17,7 +17,6 @@ const SPARKLES = [
 
 export default function Portfolio({
   name = "Anslin Shereeba",
-  date = "9 December, 2026",
   email = "anslinshereeb@gmail.com",
   phone = "+91 85644618",
   linkedin = "Shereeba",
@@ -36,17 +35,7 @@ export default function Portfolio({
         aria-label={`Portfolio cover for ${name}`}
       >
 
-        <defs>
-          <symbol id="spark" viewBox="-50 -50 100 100">
-            <path
-              d="M0,-50 C4,-18 18,-4 50,0
-              C18,4 4,18 0,50
-              C-4,18 -18,4 -50,0
-              C-18,-4 -4,-18 0,-50 Z"
-              fill="#fff0d6"
-            />
-          </symbol>
-        </defs>
+        
 
         {/* Top labels */}
         <g className="portfolio-labels">
@@ -74,9 +63,7 @@ export default function Portfolio({
               fill="transparent"
             />
 
-            <text x="1090" y="68" className="portfolio-date">
-              {date}
-            </text>
+           
 
             <path
               d="M1208 63 H1228 M1221 57 L1229 63 L1221 69"
@@ -95,21 +82,12 @@ export default function Portfolio({
           fontWeight="600"
           textLength="1135"
           lengthAdjust="spacing"
+          fontFamily=""
         >
-          portfolio
+          Portfolio
         </text>
 
-        {/* Signature */}
-        <text
-          className="portfolio-signature"
-          x="620"
-          y="385"
-          fontSize="110"
-          textAnchor="middle"
-          transform="rotate(-10 620 350)"
-        >
-          {name}
-        </text>
+       
 
         {/* Decorative sparkles */}
         {SPARKLES.map(([x, y, s], i) => (

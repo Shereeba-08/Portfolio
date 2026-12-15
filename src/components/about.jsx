@@ -47,21 +47,7 @@ export default function About({
 
         <div className="about-details">
 
-          <div>
-            <span>EDUCATION</span>
-            <h3>Computer Science and Engineering</h3>
-          </div>
-
-          <div>
-            <span>INTERESTS</span>
-            <h3>Web Development & Technology</h3>
-          </div>
-
-          <div>
-            <span>SKILLS</span>
-            <h3>C · Python · Java</h3>
-          </div>
-
+          
         </div>
 
       </div>
